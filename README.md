@@ -3,16 +3,16 @@ This README is generated automatically by scripts/update_stars.py.
 Do not edit the repository list manually; edit the script's category rules instead.
 -->
 
-# ⭐ DwR114's GitHub Stars
+# ⭐ DwR114的GitHub Stars
 
-> A collection of all public GitHub repositories starred by [@DwR114](https://github.com/DwR114).
+>GitHub上所有被[@DwR114](https://github.com/DwR114).加星标的公共仓库集合 A collection of all public GitHub repositories starred by [@DwR114](https://github.com/DwR114).
 >
-> This page is automatically synchronized with GitHub Stars.
+> 此页面与 GitHub Stars 自动同步。This page is automatically synchronized with GitHub Stars.
 
 ![Last update](https://img.shields.io/badge/auto--updated-GitHub%20Actions-blue)
 ![Stars](https://img.shields.io/badge/collection-all%20public%20stars-yellow)
 
-## Contents
+## 内容Contents
 
 <!-- CATEGORY_INDEX -->
 - [AI / 机器学习](#ai-机器学习) · 25
